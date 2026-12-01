@@ -197,7 +197,7 @@ services:
     # Without them this service is simply not started (CI, local development).
     # The tunnel's public hostnames point at http://frontend:80 and are
     # configured in the Cloudflare dashboard.
-    image: cloudflare/cloudflared:2026.10.7
+    image: cloudflare/cloudflared:2026.11.2
     container_name: icdesign-cloudflared
     profiles: [tunnel]
     restart: unless-stopped
